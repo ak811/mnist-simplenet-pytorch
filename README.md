@@ -110,6 +110,7 @@ python eval.py   --batch-size 128   --data-root data   --models-dir models   --a
 
 ---
 
+<!--
 ## Results
 
 After running `train.py` and `eval.py`, the plots below will be generated in the `assets/` directory and rendered in this README.
@@ -127,6 +128,8 @@ The plot shows the average training loss per epoch over the MNIST training set.
 Sample images from the MNIST test set with the model's predicted labels.
 
 ---
+
+-->
 
 ## Model architecture
 
@@ -164,6 +167,3 @@ Some ideas for future improvements:
 
 ---
 
-## License
-
-Choose a license that fits your needs (for example MIT) and add it as `LICENSE` in the project root.
